@@ -1,6 +1,6 @@
 {
   "name": "lernapps",
-  "image": "ghcr.io/lernapps/devcontainer:latest@sha256:91cc76f7c4073dc323d24f1fa436d2ece2bc294087c59b00dc79fc1bafa73448",
+  "image": "ghcr.io/lernapps/devcontainer:latest@sha256:c4505b983052b10f38d344a1677b508cb90e688c50966322c236888a89aeef16",
   "postCreateCommand": "if [ -f package-lock.json ]; then npm ci; fi",
   "customizations": {
     "vscode": {
